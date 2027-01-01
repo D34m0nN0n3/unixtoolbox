@@ -18,7 +18,7 @@ nav:
     - Процессы: 'processes.md'
     - Файловая система: 'file_system.md'
     - Сеть: 'network.md'
-    - SSH SCP: 'ssh_scp.md'
+    - SSH: 'ssh_scp.md'
     - VPN: 'vpn_with_ssh.md'
     - RSYNC: 'rsync.md'
     - SUDO: 'sudo.md'
