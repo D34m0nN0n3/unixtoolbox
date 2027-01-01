@@ -39,6 +39,7 @@ nav:
     - Программирование: 'programming.md'
     - Управление конфигурациями: 'configuration_management.md'
     - Defensive (оборонительная) безопасность: 'defensive_security.md'
+    - Offensive (атакующая) безопасность: 'offensive_security.md'
 
 plugins:
   - search:
